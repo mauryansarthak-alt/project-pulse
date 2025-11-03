@@ -1,0 +1,14 @@
+[theme]
+# Tumhari PPT se match karne ke liye ek professional Blue/Gold theme
+
+primaryColor="#FFD700"           # Buttons ka main color (Gold) - Yeh highlight karega
+backgroundColor="#0A192F"       # Main background (Ek bahut dark Navy Blue)
+secondaryBackgroundColor="#112240" # Widget background (Thoda light Navy Blue)
+textColor="#E0E0E0"              # Text (Off-white, jo aankhon ko chubhta nahi)
+font="sans serif"                # Clean font
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
